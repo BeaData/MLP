@@ -70,7 +70,7 @@ def main():
     parser.add_argument(
         "--model",
         type=str,
-        default="saved_model.npy"
+        default="mandatory_model.npy"
     )
 
     # network
