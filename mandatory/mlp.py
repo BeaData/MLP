@@ -1,11 +1,11 @@
 #!/usr/bin/python3
 
 """
-python mlp.py \
+python mandatory/mlp.py \
     --split \
     --dataset data.csv \
     --seed 42
-python mlp.py \
+python mandatory/mlp.py \
     --train \
     --dataset data_training.csv \
     --valid data_validation.csv
