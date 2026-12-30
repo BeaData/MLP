@@ -1,7 +1,7 @@
 #!/usr/bin/python3
 
 """
-python adammlp_es.py \
+python bonuses/ADAM_early_stopping/adammlp_es.py \
     --train \
     --dataset data_training.csv \
     --valid data_validation.csv
