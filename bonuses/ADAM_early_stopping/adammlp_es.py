@@ -220,8 +220,8 @@ def main():
             args.batch_size,
             args.lr,
             args.seed,
-            patience=10,
-            min_delta=1e-4
+            patience=args.patience,
+            min_delta=args.min_delta
         )
 
         save_model(
