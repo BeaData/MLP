@@ -1,11 +1,11 @@
 #!/usr/bin/python3
 
 """
-python adammlp.py \
+python bonuses/ADAM/adammlp.py \
     --split \
     --dataset data.csv \
     --seed 42
-python adammlp.py \
+python bonuses/ADAM/adammlp.py \
     --train \
     --dataset data_training.csv \
     --valid data_validation.csv
