@@ -67,7 +67,7 @@ def main():
     parser.add_argument(
         "--model",
         type=str,
-        default="saved_model.npy"
+        default="adam_es_model.npy"
     )
 
     # network
