@@ -12,31 +12,31 @@ This installs the required dependencies.
 
 ## Mandatory
 
-The mandatory part is implemented with:
+The mandatory implementation is located in the `mandatory/` directory:
 
 * `mlp.py`
 * `mlp_core.py`
 * `utils.py`
 
-Run the MLP with:
+Run the MLP from the project root with:
 
 ```bash
-python mlp.py
+python mandatory/mlp.py
 ```
 
 The dataset used is `data.csv`.
 
 ## Bonus
 
-Two bonus implementations are provided:
+Two additional implementations are provided in the `bonuses/` directory:
 
-* **Adam optimizer**
+* **Adam optimizer** (`bonuses/ADAM/`)
 
   * `adammlp.py`
   * `adammlp_core.py`
   * `adamutils.py`
 
-* **Adam + Early Stopping**
+* **Adam + Early Stopping** (`bonuses/ADAM_early_stopping/`)
 
   * `adammlp_es.py`
   * `adammlp_core_es.py`
